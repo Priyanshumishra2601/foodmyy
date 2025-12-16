@@ -6,12 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
-    
+    "lint": "next lint"
   },
-  "scripts": {
-  
-}
   "dependencies": {
     "framer-motion": "^12.12.1",
     "lucide-react": "^0.511.0",
